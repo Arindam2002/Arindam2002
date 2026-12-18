@@ -1,22 +1,17 @@
 ## Hi, I'm Arindam Upadhyay
 
-Backend engineer who ended up on the infrastructure side of AI, mostly by picking up whatever nobody else wanted to touch. I like the unglamorous layer: APIs that stay up, queues that don't lose messages, and LLMs running on hardware you can physically kick instead of someone else's cloud. If it involves a GPU, a schema, or a dashboard full of metrics, I'm probably poking at it.
+AI engineer who started out on the backend, and got here mostly by picking up whatever nobody else wanted to touch. I like the unglamorous layer: APIs that stay up, queues that don't lose messages, and LLMs running on hardware you can physically kick instead of someone else's cloud. If it involves a GPU, a schema, or a dashboard full of metrics, I'm probably poking at it.
 
 These days I'm building tools for myself, learning how big models are actually served and evaluated, and slowly turning "I read about it" into "I built it".
 
 ## Day job
 
-Backend engineer at a logistics software company that handles customs declarations, where I also look after most of the AI side. The main things I work on:
+Software engineer at a logistics software company that handles customs declarations, where I look after most of the AI side and a fair bit of the backend. The main things I work on:
 
 - **AI gateway**: a FastAPI gateway in front of our self-hosted Qwen models on vLLM. I led the move from rented cloud GPUs to our own hardware, and it has grown from 5 customers to 500+, at around 150K requests a month.
 - **Document extraction**: reads the invoices and shipping documents customers send in, tens of thousands of pages a month, with an eval setup for testing model and prompt changes before they go live.
 - **Agents in production**: an MCP server that lets our support team fix order data through Claude, signed in as themselves, with a person approving every change.
 - **.NET backend**: the customs platform itself, plus the email pipeline that turns customer emails into shipment bookings.
-
-## On the side
-
-- **[freight-quoting-agent](https://github.com/Arindam2002/freight-quoting-agent)**: give it a freight forwarder's inbox and it works out which suppliers to ask for rates, then drafts the quote. I built it with no agent framework or agent SDK, just the model API and my own loop, tools, memory and evals, to see how agents really work underneath.
-- **[TinyAgent](https://github.com/Arindam2002/TinyAgent)**: built alongside [*An Illustrated Guide to AI Agents*](https://ai-agents-book.com) by Maarten Grootendorst and Jay Alammar. The book builds an agent out of plain LLM calls, chapter by chapter, and this is my own version as I read, running on a local model. Still a work in progress that I chip away at for fun.
 
 ## Writing
 
@@ -24,6 +19,11 @@ I like writing up what I learn. Two posts so far, on my [blog](https://arindam20
 
 - [A vLLM Deep Dive: How a Multimodal Cache Bug Froze Our Model Server](https://arindam2002.github.io/archive/blog/vllm-multimodal-cache-bug-deep-dive): every health check green, engine completely stuck.
 - [Authorizing AI Agents, Part 1: The Borrowed Badge](https://arindam2002.github.io/archive/blog/authorizing-ai-agents-part-1-the-borrowed-badge): letting an agent change real systems through MCP while every change still has a person's name on it.
+
+## On the side
+
+- **[freight-quoting-agent](https://github.com/Arindam2002/freight-quoting-agent)**: give it a freight forwarder's inbox and it works out which suppliers to ask for rates, then drafts the quote. I built it with no agent framework or agent SDK, just the model API and my own loop, tools, memory and evals, to see how agents really work underneath.
+- **[TinyAgent](https://github.com/Arindam2002/TinyAgent)**: built alongside [*An Illustrated Guide to AI Agents*](https://ai-agents-book.com) by Maarten Grootendorst and Jay Alammar. The book builds an agent out of plain LLM calls, chapter by chapter, and this is my own version as I read, running on a local model. Still a work in progress that I chip away at for fun.
 
 ## Earlier tinkering
 
@@ -62,4 +62,4 @@ I like writing up what I learn. Two posts so far, on my [blog](https://arindam20
 
 ## Say hi
 
-[LinkedIn](https://linkedin.com/in/upadhyay-arindam) or arindamupadhyay2002@gmail.com. Always happy to talk about self-hosting models, backend design, or why your Kafka consumer is lagging.
+[LinkedIn](https://linkedin.com/in/upadhyay-arindam) or arindamupadhyay2002@gmail.com. Always up for a chat, nerdy or not.
