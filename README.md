@@ -1,4 +1,4 @@
-## Hi, I'm Arindam Upadhyay
+## Hi, I'm Ari
 
 AI engineer who started out on the backend, and got here mostly by picking up whatever nobody else wanted to touch. I like the unglamorous layer: APIs that stay up, queues that don't lose messages, and LLMs running on hardware you can physically kick instead of someone else's cloud. If it involves a GPU, a schema, or a dashboard full of metrics, I'm probably poking at it.
 
@@ -6,7 +6,7 @@ These days I'm building tools for myself, learning how big models are actually s
 
 ## Day job
 
-Software engineer at a logistics software company that handles customs declarations, where I look after most of the AI side and a fair bit of the backend. The main things I work on:
+Software engineer at a Swedish-based logistics software company that handles customs declarations, where I look after most of the AI side and a fair bit of the backend. The main things I work on:
 
 - **AI gateway**: a FastAPI gateway in front of our self-hosted Qwen models on vLLM. I led the move from rented cloud GPUs to our own hardware, and it has grown from 5 customers to 500+, at around 150K requests a month.
 - **Document extraction**: reads the invoices and shipping documents customers send in, tens of thousands of pages a month, with an eval setup for testing model and prompt changes before they go live.
