@@ -15,7 +15,7 @@ Backend engineer at a logistics software company that handles customs declaratio
 
 ## On the side
 
-- **[freight-quoting-agent](https://github.com/Arindam2002/freight-quoting-agent)** (Dec 2026): I built this to understand how agents work under the hood, so there's no agent framework or agent SDK, just the model API plus a loop, tools, memory and evals I wrote myself. It reads a freight forwarder's inbox one email at a time, works out which suppliers to ask for rates and drafts the customer quote for a person to send. On the one released case of Sidecar's LogiBench freight-quoting benchmark, it went from 60/100 to 95/100 once it could read attachments. That's a development score, since it's the case I built against, and the README covers [what it still gets wrong](https://github.com/Arindam2002/freight-quoting-agent#5-what-it-still-gets-wrong).
+- **[freight-quoting-agent](https://github.com/Arindam2002/freight-quoting-agent)**: give it a freight forwarder's inbox and it works out which suppliers to ask for rates, then drafts the quote. I built it with no agent framework or agent SDK, just the model API and my own loop, tools, memory and evals, to see how agents really work underneath.
 - **[TinyAgent](https://github.com/Arindam2002/TinyAgent)**: built alongside [*An Illustrated Guide to AI Agents*](https://ai-agents-book.com) by Maarten Grootendorst and Jay Alammar. The book builds an agent out of plain LLM calls, chapter by chapter, and this is my own version as I read, running on a local model. Still a work in progress that I chip away at for fun.
 
 ## Writing
