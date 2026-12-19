@@ -10,7 +10,7 @@ Software engineer at a Swedish-based logistics software company that handles cus
 
 - **AI gateway**: a FastAPI gateway in front of our self-hosted Qwen models on vLLM. I led the move from rented cloud GPUs to our own hardware, and it has grown from 5 customers to 500+, at around 150K requests a month.
 - **Document extraction**: reads the invoices and shipping documents customers send in, tens of thousands of pages a month, with an eval setup for testing model and prompt changes before they go live.
-- **Agents in production**: an MCP server that lets our support team fix order data through Claude, signed in as themselves, with a person approving every change.
+- **Agents in production**: an MCP server that lets our support team fix order data through Claude, signed in as themselves, plus headless Claude sessions that work through failed orders and alert support on Teams when they get stuck.
 - **.NET backend**: the customs platform itself, plus the email pipeline that turns customer emails into shipment bookings.
 
 ## Writing
