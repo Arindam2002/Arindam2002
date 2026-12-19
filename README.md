@@ -15,10 +15,11 @@ Software engineer at a Swedish-based logistics software company that handles cus
 
 ## Writing
 
-I like writing up what I learn. Two posts so far, on my [blog](https://arindam2002.github.io/archive/blog/) and on [Medium](https://medium.com/@arindamupadhyay2002):
+I like writing up what I learn. Three posts so far, on my [blog](https://arindam2002.github.io/archive/blog/) and on [Medium](https://medium.com/@arindamupadhyay2002):
 
 - [A vLLM Deep Dive: How a Multimodal Cache Bug Froze Our Model Server](https://arindam2002.github.io/archive/blog/vllm-multimodal-cache-bug-deep-dive): every health check green, engine completely stuck.
 - [Authorizing AI Agents, Part 1: The Borrowed Badge](https://arindam2002.github.io/archive/blog/authorizing-ai-agents-part-1-the-borrowed-badge): letting an agent change real systems through MCP while every change still has a person's name on it.
+- [Authorizing AI Agents, Part 2: Wiring It Up](https://arindam2002.github.io/archive/blog/authorizing-ai-agents-part-2-wiring-it-up): the plumbing behind Part 1, one hop at a time, with code and diagrams.
 
 ## On the side
 
