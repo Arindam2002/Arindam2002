@@ -4,6 +4,8 @@ AI engineer who started out on the backend, and got here mostly by picking up wh
 
 These days I'm building tools for myself, learning how big models are actually served and evaluated, and slowly turning "I read about it" into "I built it".
 
+The longer version is on my site, [arindam2002.github.io](https://arindam2002.github.io).
+
 ## Day job
 
 Senior software engineer at a Swedish-based logistics software company that handles customs declarations, where I look after most of the AI side and a fair bit of the backend. The main things I work on:
